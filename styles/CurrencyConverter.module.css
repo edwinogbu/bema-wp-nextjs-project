@@ -1,0 +1,138 @@
+/* ---------- LAYOUT ---------- */
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+/* ---------- LEFT CARD ---------- */
+
+.formCard {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  font-size: 1.6rem;
+  color: #4338ca;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.input {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* ---------- BUTTONS ---------- */
+
+.buttonRow {
+  display: flex;
+  gap: 1rem;
+}
+
+.primaryButton {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondaryButton {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+/* ---------- FEEDBACK ---------- */
+
+.result {
+  color: #047857;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.error {
+  color: #b91c1c;
+  margin-bottom: 1rem;
+}
+
+/* ---------- RIGHT CARD ---------- */
+
+.infoCard {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  padding: 2.5rem;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+}
+
+.visual {
+  height: 140px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #6366f1, #818cf8);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.infoCard h4 {
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.infoCard ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.infoCard li {
+  margin-bottom: 0.5rem;
+}
+
+.note {
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
