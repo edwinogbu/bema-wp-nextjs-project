@@ -1,3 +1,5 @@
+Technical Assessment REPORT:
+
 # Bema Integrated Services Ltd – Technical Assessment
 
 **Candidate:** Edwin Ogbu  
@@ -16,6 +18,7 @@
 7. [Automation Concept](#part-6-automation-optional)  
 8. [Screenshots](#screenshots)  
 9. [Notes & Assumptions](#notes--assumptions)  
+
 
 ---
 
@@ -92,6 +95,13 @@ async function getExchangeRate() {
     return null;
   }
 }
+
+FOR THE STANDALONE Exchange Rate CLI
+
+Exchange Rate CLI
+Run: node exchange-rate.js
+
+
 Part 3: REST API – Retrieve Plugin Variable
 Goal: Fetch EDD plugin settings via REST.
 
@@ -242,6 +252,10 @@ Next.js project structure follows clean, component-driven architecture
 
 
 
+FIND THE PROJECT ON GITHUB Repository
+
+🔗 GitHub:
+https://github.com/edwinogbu/bema-wp-nextjs-project.git
 
 
 
@@ -249,6 +263,8 @@ Next.js project structure follows clean, component-driven architecture
 
 
 
+
+NOW HERE DEVELOPERS PROJECT HISTORY WALKTHROUGH:
 # Bema Integrated Services — Headless WordPress + Next.js Test
 
 **One-line:**  
